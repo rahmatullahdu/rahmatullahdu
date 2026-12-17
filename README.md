@@ -1,32 +1,43 @@
-Welcome to my GitHub repository! I'm Mohammad Rahmat Ullah, a BA student at Dhaka University with a passion for cybersecurity, ethical hacking, and coding. Here, I'm on a journey to explore the digital realm, uncover vulnerabilities, and create secure solutions. Let me share a bit about what you can find in this repository:
+<h1 align="center">Mohammad Rahmat Ullah</h1>
 
-🚀 About Me
-👨‍💻 Currently pursuing a BA degree at Dhaka University.
-🔐 Enthusiastic about cybersecurity and ethical hacking.
-💻 Passionate about coding, and I love to dive into various programming languages and projects.
-🛠️ What I Do
-👁️‍🗨️ I explore the fascinating world of ethical hacking to understand and improve digital security.
-🧑‍💻 I enjoy coding and developing software solutions, from web applications to scripts that make life easier.
-🌐 My Projects:
+<p align="center">
+  Cybersecurity enthusiast · Ethical hacking learner · Python &amp; Bash
+</p>
 
-...
-📚 My Learning Journey
-📖 Currently, I'm learning Python, Linux, and bash scripting.
-🧰 I'm always expanding my toolkit, and you can expect to find a variety of projects here that reflect my learning process.
-🤝 Get in Touch
-📫 Feel free to reach out to me via email at rahmatullah2579@email.com
-🔗 Connect with me on LinkedIn: https://www.linkedin.com/in/mohammad-rahmat-ullah/
-🐦 Follow me on Twitter: x.com/s60v5
-🌟 Let's Collaborate
-🤝 I'm open to collaboration and sharing knowledge with like-minded individuals. If you're interested in working together or have any questions, please don't hesitate to contact me.
-Thank you for visiting my GitHub repository. Stay tuned for exciting projects, code, and insights into the world of cybersecurity, ethical hacking, and coding. Together, we can make the digital world a safer and more exciting place!
+<p align="center">
+  <a href="https://www.linkedin.com/in/mohammad-rahmat-ullah/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+  <a href="https://x.com/s60v5"><img alt="X" src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white"></a>
+</p>
 
-Happy coding and hacking!
+---
 
-Best regards,
-Mohammad Rahmat Ullah
+### About me
 
-<!---
-rahmatullahdu/rahmatullahdu is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+- 🎓 BA student at the **University of Dhaka**
+- 🔐 Focused on **web security, ethical hacking and secure coding**
+- 🛠️ I build small, practical security tools in **Python** and **Bash**
+- 🌱 Currently learning: Linux internals, web application security, automation
+- 🤝 Contributing to open source, one useful fix at a time
+
+### Tech I work with
+
+<p>
+  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
+  <img alt="Bash" src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white">
+  <img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black">
+  <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white">
+  <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white">
+</p>
+
+### Interests
+
+`Web security` · `OWASP Top 10` · `HTTP security headers` · `Recon & OSINT` · `Bug bounty` · `Automation`
+
+### Open source
+
+I contribute fixes and tests to open-source projects. Recent work: help-text and test fixes in
+[sno-ai/agent-skills](https://github.com/sno-ai/agent-skills).
+
+---
+
+<p align="center"><i>Building things that make the web a little safer.</i></p>
