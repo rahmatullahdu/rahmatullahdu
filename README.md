@@ -38,6 +38,7 @@
 | Project | What it does |
 | --- | --- |
 | [**headerguard**](https://github.com/rahmatullahdu/headerguard) | Grades a website's HTTP security headers (HSTS, CSP, clickjacking protection and more) from 0 to 100 and gives a concrete fix for each problem. Pure Python CLI with JSON output and a CI mode. |
+| [**passguard**](https://github.com/rahmatullahdu/passguard) | Checks whether a password appears in known data breaches via Have I Been Pwned, using k-anonymity so the password never leaves your machine. Includes an offline strength estimate with plain-language feedback. |
 
 ### Open source
 
