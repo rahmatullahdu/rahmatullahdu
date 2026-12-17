@@ -33,6 +33,12 @@
 
 `Web security` · `OWASP Top 10` · `HTTP security headers` · `Recon & OSINT` · `Bug bounty` · `Automation`
 
+### Projects
+
+| Project | What it does |
+| --- | --- |
+| [**headerguard**](https://github.com/rahmatullahdu/headerguard) | Grades a website's HTTP security headers (HSTS, CSP, clickjacking protection and more) from 0 to 100 and gives a concrete fix for each problem. Pure Python CLI with JSON output and a CI mode. |
+
 ### Open source
 
 I contribute fixes and tests to open-source projects. Recent work: help-text and test fixes in
